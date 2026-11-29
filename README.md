@@ -1,1 +1,1 @@
-www.worldpeacebtn.github.io/lastcard
+www.worldpeacebtn.github.io/lastcard/
